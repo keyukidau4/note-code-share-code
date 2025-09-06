@@ -1,0 +1,17 @@
+.monacoEditor {
+  border: 2px solid purple;
+  padding: 10px;
+}
+
+@media (max-width: 750px) {
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    display: block;
+    width: 100%;
+  }
+
+  .table-responsive table {
+    min-width: 760px; 
+  }
+}
